@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>隔牆的呼吸｜記憶資料庫籌資站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="隔牆的呼吸首頁">
+        <span class="brand-mark"></span>
+        <span>隔牆的呼吸</span>
+      </a>
+      <nav aria-label="主要導覽">
+        <a href="#funding">籌資</a>
+        <a href="#characters">角色互動</a>
+        <a href="#budget">預算</a>
+        <a href="#memories">記憶節點</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Film Memory Database 06 / Campus Archive</p>
+          <h1 id="hero-title">隔牆的呼吸</h1>
+          <p class="lead">
+            一座被冷色牆面封存的青春記憶庫，正在邀請觀眾解鎖角色訊息、支持製作，並一起讓林修宇走出牆邊。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#funding">查看籌資進度</a>
+            <a class="ghost-action" href="#characters">進入角色文本</a>
+          </div>
+        </div>
+
+        <div class="memory-console" aria-label="電影主視覺記憶資料庫">
+          <img src="assets/memory-database.svg" alt="清透記憶資料庫中的四位角色訊號與玻璃牆" />
+          <div class="console-readout">
+            <span>Archive Status</span>
+            <strong>牆後聲紋同步中</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="funding" class="section funding-grid" aria-labelledby="funding-title">
+        <div>
+          <p class="section-kicker">Crowdfunding Core</p>
+          <h2 id="funding-title">讓一部青春療癒電影真正開拍</h2>
+          <p>
+            本站把企劃書、觀眾互動和募資進度放在同一個清透資料庫中。觀眾每一次解鎖角色文本，都是一次靠近角色內心的行銷互動，也能直接看見資金如何支撐製作。
+          </p>
+        </div>
+
+        <article class="funding-panel">
+          <div class="panel-head">
+            <span>Current Funding</span>
+            <strong id="funding-percent">0%</strong>
+          </div>
+          <div class="progress-track" aria-label="籌資進度">
+            <div id="funding-bar" class="progress-fill"></div>
+          </div>
+          <div class="funding-stats">
+            <div>
+              <span>已募得</span>
+              <strong id="funding-raised">NT$0</strong>
+            </div>
+            <div>
+              <span>目標金額</span>
+              <strong id="funding-goal">NT$0</strong>
+            </div>
+          </div>
+          <p id="funding-note" class="funding-note"></p>
+        </article>
+      </section>
+
+      <section class="section pledge-section" aria-labelledby="pledge-title">
+        <div class="section-heading">
+          <p class="section-kicker">Audience Support</p>
+          <h2 id="pledge-title">贊助方案</h2>
+        </div>
+        <div id="pledge-list" class="pledge-list" aria-live="polite"></div>
+      </section>
+
+      <section id="characters" class="section character-lab" aria-labelledby="character-title">
+        <div class="section-heading">
+          <p class="section-kicker">Character Text Interface</p>
+          <h2 id="character-title">角色文本互動</h2>
+          <p>選擇角色，再點選訊息片段。資料庫會回傳角色的內心聲紋與對電影主題的呼應。</p>
+        </div>
+
+        <div class="character-interface">
+          <div id="character-tabs" class="character-tabs" role="tablist" aria-label="角色列表"></div>
+          <article class="dialogue-card">
+            <div class="dialogue-meta">
+              <span id="character-role">角色</span>
+              <strong id="character-name">林修宇</strong>
+            </div>
+            <p id="character-description"></p>
+            <div id="prompt-chips" class="prompt-chips" aria-label="互動訊息選項"></div>
+            <div class="message-window" aria-live="polite">
+              <span id="message-label">記憶回覆</span>
+              <p id="character-message"></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="budget" class="section budget-section" aria-labelledby="budget-title">
+        <div>
+          <p class="section-kicker">Marketing Ratio</p>
+          <h2 id="budget-title">行銷預算比例</h2>
+          <p>
+            本企劃設定行銷預算佔總籌資目標 <strong id="marketing-ratio-text">0%</strong>。比例會明確顯示在頁面，方便日後依提案版本調整。
+          </p>
+        </div>
+        <div class="budget-board">
+          <div class="budget-total">
+            <span>行銷預算估算</span>
+            <strong id="marketing-budget">NT$0</strong>
+          </div>
+          <div id="budget-list" class="budget-list"></div>
+        </div>
+      </section>
+
+      <section id="memories" class="section memories-section" aria-labelledby="memories-title">
+        <div class="section-heading">
+          <p class="section-kicker">Scene Nodes</p>
+          <h2 id="memories-title">六個記憶節點</h2>
+        </div>
+        <div id="scene-list" class="scene-list"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>《隔牆的呼吸》電影籌資暨觀眾互動網站｜資料變數集中於 script.js 頂部。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
